@@ -1,0 +1,49 @@
+<!-- this is a simple feedback form(Q3) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+
+<body>
+    <form action="\server">
+        <h3>Feedback Form</h3>
+        <div>
+            <label for="name">Name:</label>
+            <input id="name" name="name" placeholder="Write your name" />
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input id="email" name="email" placeholder="Write your email" />
+        </div>
+        <div>
+            <label for="msg">Message:</label>
+            <br>
+            <textarea id="msg" name="msg" rows="4" cols="30"></textarea>
+        </div>
+        <div>
+            <label for="rating">Rate us out of 5:</label>
+            <br>
+            <input type="radio" id="one" name="rate" />
+            <label for="one">1</label>
+            <br>
+            <input type="radio" id="two" name="rate" />
+            <label for="two">2</label>
+            <br>
+            <input type="radio" id="three" name="rate" />
+            <label for="three">3</label>
+            <br>
+            <input type="radio" id="four" name="rate" />
+            <label for="four">4</label>
+            <br>
+            <input type="radio" id="five" name="rate" />
+            <label for="five">5</label>
+        </div>
+        <button >Send your message!</button>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+div {
+    height: 200px;
+    width: 200px;
+    background-color: rgb(0, 64, 0);
+}
+
+#opacity {
+    background-color: chocolate;
+    /* opacity is applied to the all the contents of the elements */
+    opacity: 1;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use of buttons</title>
+</head>
+<body>
+    <button>hello</button> <!--this will not perform any action, since it is outside the form-->
+     <form action="/server">
+        <div>
+            <label for="username">Username</label>
+            <input type="username" id="username" placeholder="enter username" />
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="enter password" />
+        </div>
+
+        <div>
+            <label for="age">Age</label>
+            <input type="number" id="age" placeholder="enter age" />
+        </div>
+
+        <!-- button types -->
+        <button type="submit">Submit</button>
+        <button type="button">do something</button>   <!--this is not having any action-->
+        <button type="reset">Reset</button>
+        <br>
+
+        <!-- button using input -->
+        <input type="button" value="click me"/>  <!--value is used to display some text on button-->
+        <input type="submit" value="submit here"/> <!--submit type, automatically diplays Submits text on button-->
+
+    </form>
+</body>
+</html>

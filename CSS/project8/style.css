@@ -1,0 +1,51 @@
+h1 {
+    /* text align property */
+    text-align: center;
+
+    /* text-align: right; */
+    /* border: solid;
+    width: 50%; */
+    
+    /* font weight property */
+    font-weight: normal;    
+
+    /* text decoration property */
+    text-decoration: wavy red underline;
+
+    /* line height property */
+    line-height: 2.5;
+
+    /* letter spacing property */
+    letter-spacing: 5px;
+
+    /* font-size property */
+    font-size: 50px;
+
+    /* font-family */
+    font-family: avant garde, didot, sans-serif;
+}
+
+p {
+    text-align: left;
+    font-weight: lighter;
+    /* text-decoration: blue wavy underline; */
+    line-height: normal;
+    letter-spacing: normal;
+    font-size: 15px;
+    font-family: Papyrus;
+}
+
+h2 {
+    text-align: left;
+    font-weight: 100;
+    /* text-decoration: red overline; */
+    line-height: normal;
+    letter-spacing: normal;
+    font-family: Impact;
+}
+
+h3 {
+    text-decoration: gray line-through;
+    letter-spacing: normal;
+    font-family: Calibri;
+}

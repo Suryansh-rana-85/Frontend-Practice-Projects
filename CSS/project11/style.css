@@ -1,0 +1,52 @@
+div {
+    height: 200px;
+    width: 500px;
+    
+    /* to show the individual div boxes */
+    background-color: pink;
+
+    /* border-width: 5px;
+    border-style: solid;
+    border-color: yellow; */
+
+    /* Using border-shorthand */
+    border: 5px solid black;
+
+    /* Border styling */
+    /* border-left-color: brown;
+    border-left-style: dashed;
+    border-top-color: brown;
+    border-top-style: dashed; */
+
+    border-radius: 20px;
+
+    /* Padding for div*/
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+
+    /* Margin */
+    margin: 10px 20px 30px 40px; 
+}
+
+h1 {
+    /* border-width: 2px;
+    border-style: dashed;
+    border-color: green; */
+
+    /* Using border-shorthand */
+    border: 2px dashed green;
+
+    /* h1 is having default margin, we've removed the margin */
+    margin: 0px;
+}
+
+/* padding for button */
+button {
+    border: 2px solid black;
+    border-radius: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: darkkhaki;
+}

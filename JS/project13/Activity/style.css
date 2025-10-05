@@ -1,0 +1,10 @@
+body {
+    text-align: center;
+    background-color: rgb(51, 71, 74);
+}
+div {
+    height: 100px;
+    width: 500px;
+    border: 1px solid black;
+    margin: auto;
+}

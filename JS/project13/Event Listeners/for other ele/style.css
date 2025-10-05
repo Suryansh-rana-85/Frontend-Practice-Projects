@@ -1,0 +1,11 @@
+p {
+    font-weight: 500;
+    background-color: rgb(85, 235, 85);
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border: 1px solid black;
+}

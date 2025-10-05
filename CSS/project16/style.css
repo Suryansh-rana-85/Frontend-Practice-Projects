@@ -1,0 +1,27 @@
+/* this is for em unit, for font size */ */
+#outer {
+    background-color: darkolivegreen;
+    border: 2px solid black;
+    height: 300px;
+    width: 300px;
+    font-size: 10px;
+}
+
+#inner {
+    background-color: chocolate;
+    height: 100px;
+    width: 100px;
+    font-size: 1em;
+    padding: 0.5em;
+}
+/* 
+button {
+    font-size: 10px;
+    background-color: cornflowerblue;
+    border-radius: 15px;
+    border: 2px solid yellowgreen;
+    /* to increase the padding when the font size increases */
+    padding-left: 1em;
+    padding-right: 1em;
+
+} */

@@ -1,0 +1,30 @@
+div {
+    height: 200px;
+    width: 500px;
+    
+    /* Using border-shorthand */
+    border: 5px solid black;
+
+    /* border-radius: 20px; */
+
+    /* to form oval borders */
+    border-radius: 50%;
+}
+
+h1 {
+    border: 4px dashed red;
+    border-radius: 20px;
+}
+
+
+
+/* To convert the rectangular boxes into circles */
+div {
+    /* height: 500px;
+    width: 500px; */
+    
+    /* Using border-shorthand */
+    /* border: 5px solid black; */
+
+    /* border-radius: 50%; */
+}

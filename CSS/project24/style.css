@@ -1,0 +1,12 @@
+div {
+    height: 700px;
+    width: 900px;
+    background-color: #8a2be2ff;
+    margin-top: 0;
+    margin: 0 auto;
+
+    /* bg image */
+    background-image: url(bgimage.jpg);
+    background-size: cover;
+
+}

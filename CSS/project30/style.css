@@ -1,0 +1,67 @@
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+
+    /* animation-name: fontAnimator;
+    animation-timing-function: ease-in-out;
+    animation-duration: 2s;
+    animation-delay: 0.5s;
+    animation-iteration-count: 2;
+    animation-direction: infinite; */
+
+    /* animation-name: bgcChanger;
+    animation-timing-function: ease-in-out;
+    animation-duration: 2s;
+    animation-delay: 0.5s;
+    animation-iteration-count: 2;
+    animation-direction: infinite; */
+
+    /* animation-name: widthChanger;
+    animation-timing-function: ease-in-out;
+    animation-duration: 2s;
+    animation-delay: 0.5s;
+    animation-iteration-count: 2;
+    animation-direction: infinite; */
+
+    /* ANIIMATION SHORTHAND for colourAninmator */
+    animation: colourAnimator 5s ease-in-out 2s 10 normal;
+
+
+}
+
+@keyframes fontAnimator {
+    from {
+        font-size: 20px;
+    }
+    to {
+        font-size: 40px;
+    }
+}
+
+@keyframes bgcChanger {
+    from {
+        background-color: pink;
+    }
+    to {
+        background-color: blue;
+    }
+}
+
+@keyframes widthChanger {
+    from {
+        width: 100px;
+        background-color: red;
+    }
+    to {
+        width: 500px;
+        background-color: blue;
+    }
+}
+
+@keyframes colourAnimator {
+    0% {background-color: green;}
+    30% {background-color: blueviolet;}
+    60% {background-color: #ffef09;}
+    100% {background-color: #000000;}
+}

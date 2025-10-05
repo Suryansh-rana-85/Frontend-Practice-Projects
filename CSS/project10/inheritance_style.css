@@ -1,0 +1,15 @@
+div {
+    background-color: yellow;
+}
+
+input {
+    background-color: crimson;
+}
+
+button:hover {
+    background-color: red;
+}
+button {
+    background-color: hotpink;
+}
+

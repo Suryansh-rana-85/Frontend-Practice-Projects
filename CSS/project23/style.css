@@ -1,0 +1,11 @@
+div {
+    height: 100px;
+    width: 200px;
+    text-align: center;
+    background-color: #7aa874;
+    
+    margin: 20px;
+    margin: 0 auto;
+
+    box-shadow: 5px 5px 10px #000000;
+}

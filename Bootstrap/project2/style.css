@@ -1,0 +1,9 @@
+/* styling done for base class */
+#base {
+    background-color: green;
+}
+
+/* for container */
+.container {
+    background-color: rgb(180, 255, 251);
+}

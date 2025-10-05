@@ -1,0 +1,8 @@
+div {
+    height: 200px;
+    width: 200px;
+    /* 4th parameter is alpha value */
+    background-color: rgba(255, 0, 0, 0.5);
+    /* alpha value can be in hex code of 6 digit */
+    /* background-color: #9b501ea0; */
+}

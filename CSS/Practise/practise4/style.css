@@ -1,0 +1,42 @@
+body {
+    font-family: Georgia;
+}
+
+p {
+    color: #964B00;
+    text-align: center;
+    line-height: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: red;
+
+}
+
+span {
+    text-decoration: underline;
+}
+
+a {
+    color: rgb(0, 255, 0);
+    text-decoration: none;
+}
+
+h3 {
+    text-align: center;
+    color: black;
+}
+
+h4 {
+    text-align: center;
+}
+
+textarea {
+    color: black;
+}
+
+button {
+    background-color: white;
+    color: blueviolet;
+}

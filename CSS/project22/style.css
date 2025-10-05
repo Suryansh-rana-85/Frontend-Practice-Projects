@@ -1,0 +1,49 @@
+section {
+    margin-top: 200px;
+}
+
+div {
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+div:nth-of-type(2n) {
+    background-color: #f7db6a;
+}
+
+div:nth-of-type(3n) {
+    background-color: #ebb02d;
+}
+
+/* Transform */
+#one {
+    transform: rotate(345deg);
+}
+
+/* scale */
+#two {
+    /* transform: scale(3); */
+    /* transform: scale(0.5, 2); */
+    transform: scaleY(2);  /*only one proeprty will be applied either x or y*/
+    transform: scaleX(0.5);
+}
+
+#three {
+    transform: translate(100px);   /* x dirn */
+    transform: translate(50px, 50px);
+
+    /* transform: translateY(50px); */
+    /* transform: translateX(50px); */
+}
+
+#four {
+    transform: skew(30deg);
+}
+
+#five {
+    transform: rotate(-20deg) translate(30px) skew(45deg) scale(0.5, 2);
+}

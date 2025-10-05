@@ -1,0 +1,18 @@
+h2 {
+    background-color: chartreuse;
+    border: 2px solid black;
+    width: 33.33%;
+}
+
+#outer {
+    height: 200px;
+    width: 200px;
+    background-color: firebrick
+}
+
+#inner {
+    height: 50px;
+    width: 50px;
+    background-color: darkorchid;
+    margin-left: 30%;
+}

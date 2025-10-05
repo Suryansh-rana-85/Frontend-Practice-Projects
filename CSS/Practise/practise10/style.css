@@ -1,0 +1,13 @@
+/* after li elements are converted to inline elements, the bullet points disappear  */
+
+.list {
+    display: inline;
+}
+
+.list-inline {
+    display: flex;
+}
+
+.list-inline li {
+    margin: 20px;
+}

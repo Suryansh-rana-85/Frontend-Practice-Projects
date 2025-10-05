@@ -1,0 +1,126 @@
+/* important in css */
+h3 {
+    background-color: antiquewhite !important;
+}
+
+/* universal selector */
+* {
+    font-family: 'Courier New';
+}
+
+/* element selector */
+h1,
+h3 {
+    color: #f52936;
+}
+
+/* id selector */
+#login {
+    background-color: white;
+}
+#signup {
+    background-color: #f52936;
+    color: white;
+}
+
+/* class selector */
+.upvote {
+    background-color: green;
+    color: aliceblue;
+}
+
+/* descendant selector */
+.post a {
+    color: purple;
+    background-color: yellow;
+}
+nav ul li a {
+    color: purple;
+}
+
+/* Adjacent Sibling Combinator */
+p+h3 {
+    text-decoration: underline;
+}
+.upvote+button {
+    background-color: cornsilk;
+    color: darkblue;
+}
+
+/* Child combinator */
+div>input {
+    background-color: cornsilk;
+}
+
+/* Attribute selector */
+input[type="text"] {
+    color: darkgreen;
+}
+input[type="password"] {
+    color: red;
+}
+input[type] {
+    background-color: chartreuse;
+}
+div[id="myId"] {
+    color: cornflowerblue;
+}
+
+
+                            /* PSEUDO CLASSES */
+
+/* Pseudo Class - hover */
+button:hover {
+    background-color: black;
+    color: white;   /*will turn the color of the text of the button to white in hover on it*/
+}
+h3:hover {
+    text-decoration: overline;
+}
+
+/* Pseudo Class - active */
+button:active {
+    background-color: beige;
+    color: black;
+}
+p:active {
+    font-weight: bold;
+    color: chartreuse;
+}
+
+/* Pseudo Class - checked */
+input[type="radio"]:checked+label {
+    font-weight: bold;
+    color: red;
+}
+
+/* Pseudo Class - nth of type() */
+div:nth-of-type(2n) {
+    background-color: chartreuse;
+    font-weight: bold;
+}
+
+
+
+                            /* PSEUDO ELEMENTS */
+/* PSEUDO ELEMENT-FIRST-LETTER */
+h1::first-letter {
+    color: black;
+}
+/* PSEUDO ELEMENT - FIRST-LINE */
+p::first-line {
+    color:crimson;
+}
+/* PSEUDO ELEMENTS - selection */
+p::selection {
+    background-color: lightblue;
+}
+
+
+/* CASCADING PROPERTY */
+h3 {
+    background-color: darkkhaki;
+}
+h3 {
+    background-color: blue;
+}

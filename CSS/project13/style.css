@@ -1,0 +1,26 @@
+/* This is done for getting that inline elements don't respect
+    height, width, top and bottom of margin and padding */
+span { 
+    /* span is an inline element */
+    height: 200px;
+    width: 200px;
+    /* background-color: darkturquoise; */
+    border: 2px solid black;    
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 50px;
+    padding: 50px 50px 50px;
+}
+
+div {
+    /* div is a block element */
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;    
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 50px;
+    padding: 50px 50px 50px;
+}

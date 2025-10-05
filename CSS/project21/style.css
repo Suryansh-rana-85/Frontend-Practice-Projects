@@ -1,0 +1,15 @@
+div {
+    height: 200px;
+    width: 200px;
+    background-color: lightcoral;
+
+    /* to bring the div in center */
+    margin: 0 auto;
+    margin-top: 0px;
+    transition: margin-top 2s ease-in-out 0.2s;
+}
+
+/* when we hover on it, the div block moves down(its margin top changes) */
+.transitions:hover {
+    margin-top: 300px;
+}
